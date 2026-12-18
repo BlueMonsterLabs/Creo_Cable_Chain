@@ -1,0 +1,13 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="CreoCableChain" type="Application" factoryName="Application">
+    <envs>
+      <env name="PATH" value="C:\ptc\Creo 12.4.4.0\Common Files\x86e_win64\obj;C:\ptc\Creo 12.4.4.0\Common Files\x86e_win64\lib;C:\ptc\Creo 12.4.4.0\Parametric\bin;$PATH$" />
+    </envs>
+    <option name="MAIN_CLASS_NAME" value="CreoCableChain" />
+    <module name="CreoCableChain" />
+    <option name="VM_PARAMETERS" value="-Djava.library.path=&quot;C:\ptc\Creo 12.4.4.0\Common Files\x86e_win64\lib&quot; --enable-native-access=ALL-UNNAMED" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
